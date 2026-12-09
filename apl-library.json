@@ -1,20 +1,20 @@
 {
-  "name": "xtgeo",
-  "package": "xtgeo",
-  "version": "1.0.0",
-  "title": "مكتبة xtgeo — مكتبة xtgeo للغة APL للغة APL",
-  "description": "مكتبة xtgeo للغة APL. كلمات عربية للغة APL تلف حزمة xtgeo.",
-  "entry": "xtgeo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xtgeo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xtgeo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xtgeo"
+ "name": "xtgeo",
+ "package": "xtgeo",
+ "version": "1.0.0",
+ "title": "مكتبة xtgeo للغة APL",
+ "description": "مكتبة xtgeo للغة APL. كلمات عربية للغة APL تلف حزمة xtgeo.",
+ "entry": "xtgeo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xtgeo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xtgeo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xtgeo"
 }
