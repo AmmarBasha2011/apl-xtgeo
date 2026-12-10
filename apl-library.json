@@ -3,7 +3,7 @@
  "package": "xtgeo",
  "version": "1.0.0",
  "title": "مكتبة xtgeo للغة APL",
- "description": "مكتبة xtgeo للغة APL. كلمات عربية للغة APL تلف حزمة xtgeo.",
+ "description": "معالجة الشبكات ثلاثية الأبعاد والآبار بأسماء عربية: الخرائط والخصائص.",
  "entry": "xtgeo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
